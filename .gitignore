@@ -1,0 +1,45 @@
+# Laravel core
+/vendor
+/node_modules
+
+# Environment files
+.env
+.env.backup
+.env.production
+
+# Laravel storage
+/storage/*.key
+/storage/app/public
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+# Cache & compiled files
+/bootstrap/cache/*.php
+/public/hot
+/public/storage
+
+# PHPUnit
+.phpunit.result.cache
+
+# IDE / Editor
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Composer
+composer.lock
+
+# NPM
+package-lock.json
+yarn.lock
+
+# Misc
+*.log
+*.tmp
